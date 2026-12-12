@@ -5,92 +5,154 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Pusula: League of Legends oyuncuları için ücretsiz Windows yardımcısı. Şampiyon seçimi, build, oyun içi panel ve maç sonrası gelişim.">
 <title>Pusula — League of Legends oyuncuları için ücretsiz masaüstü yardımcısı</title>
+<link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 <link rel="alternate" hreflang="en" href="en/index.html">
 </head>
 <body>
-<header>
+<div class="top"><div class="wrap">
+  <a class="brand" href="index.html"><img src="logo.svg" alt="">Pusula</a>
   <nav>
-    <a class="lang" href="en/index.html" hreflang="en">English</a>
-    <a href="index.html" aria-current="page">Ana sayfa</a>
-    <a href="kosullar.html">Kullanım Koşulları</a>
-    <a href="gizlilik.html">Gizlilik Politikası</a>
+    <a href="#ozellikler">Özellikler</a>
+    <a href="#nasil">Nasıl kullanılır</a>
+    <a href="#kurallar">Riot kuralları</a>
+    <a href="#sss">SSS</a>
   </nav>
-  <h1><span>Pusula</span></h1>
-  <p class="tagline">League of Legends'a yeni başlayan oyunculara şampiyon seçiminde, build'de ve maçtan maça gelişmede yardım eden ücretsiz bir Windows uygulaması.</p>
-</header>
+  <a class="lang" href="en/index.html" hreflang="en">English</a>
+</div></div>
 
-<main>
-  <h2>Ne yapar?</h2>
-  <div class="grid">
-    <div class="card">
-      <h3>Şampiyon seçimi</h3>
-      <p>Rolünde iyi giden şampiyonlar, koridor rakibine karşı iyi eşleşmeler, kör seçimde güvenli seçenekler, ban önerileri ve alt koridorda iyi ikililer. Takımının hasar ve ön saf dengesi, şampiyonun yetenekleri ve ipuçları.</p>
-    </div>
-    <div class="card">
-      <h3>Rün, büyü ve eşya seti</h3>
-      <p>Seçtiğin şampiyon için rün sayfası, büyüler ve eşya seti istemciye yüklenir. Hepsini istemcide istediğin gibi değiştirebilirsin; ayarlardan kapatılabilir.</p>
-    </div>
-    <div class="card">
-      <h3>Oyun içi panel</h3>
-      <p>Bir tuşla açılan küçük panel: sıradaki eşyan, altınının neye yettiği, 6'lı build, rakiplerin eşyalarına göre değiştirme önerisi, eşyanın açıklaması. Sadece skor tablosunda zaten görebildiğin bilgiyi kullanır.</p>
-    </div>
-    <div class="card">
-      <h3>Maçtan sonra</h3>
-      <p>Basit bir karne (minyon, ölüm zamanları, görüş, öldürmeye katılım, hasar payı), son maçlarındaki gelişimi gösteren grafikler ve kendi geçmişine göre hedefler.</p>
-    </div>
-    <div class="card">
-      <h3>Bildirimler</h3>
-      <p>Eşya alabilecek altının olunca, seviye atlayınca önerilen yetenek, totem zamanı ve güç artışları (seviye 2 ve 6, sen ya da koridor rakibin ana eşya bitirince) için küçük bildirimler. Her biri ayarlardan kapatılabilir.</p>
-    </div>
-    <div class="card">
-      <h3>Koridor ipuçları</h3>
-      <p>Yüksek elo verisinde senin şampiyonunun rakibine karşı koridorda önde mi geride mi olduğuna göre tek bir öneri: baskı kur ya da sakin oyna. Belirgin fark yoksa bir şey söylemez.</p>
+<div class="hero"><div class="wrap">
+  <img src="logo.svg" alt="Pusula logosu">
+  <div>
+    <h1>Pusula</h1>
+    <p>League of Legends'a yeni başlayan oyunculara şampiyon seçiminde, build'de ve maçtan maça gelişmede yardım eden ücretsiz bir Windows uygulaması.</p>
+    <div class="badges">
+      <span class="badge">Ücretsiz</span>
+      <span class="badge">Hesap ve şifre istemez</span>
+      <span class="badge">Verin bilgisayarında kalır</span>
+      <span class="badge">Master+ maç istatistikleri</span>
     </div>
   </div>
+</div></div>
 
-  <h2>Nasıl kullanılır?</h2>
-  <ol class="flow">
-    <li><strong>LoL istemcisini aç, sonra Pusula'yı aç.</strong> Pusula istemciyi kendisi bulur; giriş ya da şifre istemez.</li>
-    <li><strong>Şampiyon seçimi.</strong> Ayrı bir pencerede öneriler görünür. Şampiyonunu seçince rün, büyü ve eşya seti istemciye yüklenir.</li>
-    <li><strong>Maç.</strong> Oyunda P tuşuyla küçük paneli açıp kapatırsın. Yan ekranda (ikinci monitör ya da pencere) daha ayrıntılı bilgi durur.</li>
-    <li><strong>Maç sonu.</strong> Karnen ve hedeflerin yan ekranda açılır; maç gelişim grafiklerine eklenir.</li>
-    <li><strong>Yeni yama.</strong> Uygulama yeni build istatistiklerini kendisi indirir; bir şey yapman gerekmez.</li>
-  </ol>
+<main class="wrap">
+  <section id="ozellikler">
+    <h2>Ne yapar?</h2>
+    <div class="grid">
+      <div class="card">
+        <span class="ic">🎯</span>
+        <h3>Şampiyon seçimi</h3>
+        <p>Rolünde iyi giden şampiyonlar, koridor rakibine karşı iyi eşleşmeler, kör seçimde güvenli seçenekler, ban önerileri ve alt koridorda iyi ikililer. Takımının hasar ve ön saf dengesi, şampiyonun yetenekleri ve ipuçları.</p>
+      </div>
+      <div class="card">
+        <span class="ic">⚙️</span>
+        <h3>Rün, büyü ve eşya seti</h3>
+        <p>Seçtiğin şampiyon için rün sayfası, büyüler ve eşya seti istemciye yüklenir. Hepsini istemcide istediğin gibi değiştirebilirsin; ayarlardan kapatılabilir.</p>
+      </div>
+      <div class="card">
+        <span class="ic">🧭</span>
+        <h3>Oyun içi panel</h3>
+        <p>Bir tuşla açılan küçük panel: sıradaki eşyan, altınının neye yettiği, 6'lı build, rakiplerin eşyalarına göre değiştirme önerisi, eşyanın açıklaması. Sadece skor tablosunda zaten görebildiğin bilgiyi kullanır.</p>
+      </div>
+      <div class="card">
+        <span class="ic">📈</span>
+        <h3>Maçtan sonra</h3>
+        <p>Basit bir karne (minyon, ölüm zamanları, görüş, öldürmeye katılım, hasar payı), son maçlarındaki gelişimi gösteren grafikler ve kendi geçmişine göre hedefler.</p>
+      </div>
+      <div class="card">
+        <span class="ic">🔔</span>
+        <h3>Bildirimler</h3>
+        <p>Eşya alabilecek altının olunca, seviye atlayınca önerilen yetenek, totem zamanı ve güç artışları (seviye 2 ve 6, sen ya da koridor rakibin ana eşya bitirince) için küçük bildirimler. Her biri ayarlardan kapatılabilir.</p>
+      </div>
+      <div class="card">
+        <span class="ic">🛡️</span>
+        <h3>Koridor ipuçları</h3>
+        <p>Yüksek elo verisinde senin şampiyonunun rakibine karşı koridorda önde mi geride mi olduğuna göre tek bir öneri: baskı kur ya da sakin oyna. Belirgin fark yoksa bir şey söylemez.</p>
+      </div>
+    </div>
+  </section>
 
-  <h2>Riot kurallarına uyum</h2>
-  <table>
-    <tr><td>Oyun belleği</td><td>Okunmaz. Sadece oyunun resmî yerel arayüzleri kullanılır: League Client API ve Live Client Data API.</td></tr>
-    <tr><td>Bilinmeyen bilgi</td><td>Panel, oyuncunun oyunda zaten göremediği hiçbir bilgiyi göstermez.</td></tr>
-    <tr><td>Sayaçlar</td><td>Rakibin yetenek, ulti ya da büyü bekleme süresi ve zamanlayıcısı yoktur.</td></tr>
-    <tr><td>Otomasyon</td><td>Senin yerine tuşa basmaz, yetenek puanı vermez, oynamaz. Sadece öneri yapar; kararı sen verirsin.</td></tr>
-    <tr><td>Gizli oyuncular</td><td>Oyuncu adı, eski Riot ID'leri ya da oyunun gizlediği oyuncular gösterilmez veya analiz edilmez.</td></tr>
-    <tr><td>Derece</td><td>MMR, ELO ya da kendi puanlama sistemi yoktur.</td></tr>
-    <tr><td>Modlar</td><td>Sadece Sihirdar Vadisi; ARAM'da sadece rün yüklenir. Arena ve diğer modlarda hiçbir şey yapmaz, Arena istatistiği yoktur.</td></tr>
-    <tr><td>Reklam ve ücret</td><td>Ücretsizdir. Oyunda, panelde ve istemcide reklam yoktur.</td></tr>
-    <tr><td>API anahtarı</td><td>Uygulamanın içinde Riot API anahtarı yoktur; uygulama Riot API'ye istek göndermez.</td></tr>
-  </table>
+  <section id="nasil">
+    <h2>Nasıl kullanılır?</h2>
+    <ol class="flow">
+      <li><strong>LoL istemcisini aç, sonra Pusula'yı aç.</strong> Pusula istemciyi kendisi bulur; giriş ya da şifre istemez.</li>
+      <li><strong>Şampiyon seçimi.</strong> Ayrı bir pencerede öneriler görünür. Şampiyonunu seçince rün, büyü ve eşya seti istemciye yüklenir.</li>
+      <li><strong>Maç.</strong> Oyunda P tuşuyla küçük paneli açıp kapatırsın. Yan ekranda (ikinci monitör ya da pencere) daha ayrıntılı bilgi durur.</li>
+      <li><strong>Maç sonu.</strong> Karnen ve hedeflerin yan ekranda açılır; maç gelişim grafiklerine eklenir.</li>
+      <li><strong>Yeni yama.</strong> Uygulama yeni build istatistiklerini kendisi indirir; bir şey yapman gerekmez.</li>
+    </ol>
+  </section>
 
-  <h2>Build verisi nereden geliyor?</h2>
-  <p>Geliştirici, Riot API'sinden Türkiye, Batı Avrupa ve Kore sunucularındaki Master ve üstü dereceli maçları kendi anahtarıyla toplar. Maçlardan sadece şampiyon, rol ve yama başına toplu sayılar çıkarılır (bir eşyanın ne sıklıkla alındığı, o maçların ne kadarının kazanıldığı, koridor altın farkı gibi). Bu dosyada oyuncu adı, Riot ID ya da başka bir kişisel bilgi yoktur. Uygulama her yamada sadece bu toplu istatistik dosyasını indirir.</p>
+  <section id="kurallar">
+    <h2>Riot kurallarına uyum</h2>
+    <p class="lead">Pusula, Riot'un geliştirici politikalarına göre tasarlandı.</p>
+    <table>
+      <tr><td>Oyun belleği</td><td><span class="ok">✓</span>Okunmaz. Sadece oyunun resmî yerel arayüzleri kullanılır: League Client API ve Live Client Data API.</td></tr>
+      <tr><td>Bilinmeyen bilgi</td><td><span class="ok">✓</span>Panel, oyuncunun oyunda zaten göremediği hiçbir bilgiyi göstermez.</td></tr>
+      <tr><td>Sayaçlar</td><td><span class="ok">✓</span>Rakibin yetenek, ulti ya da büyü bekleme süresi ve zamanlayıcısı yoktur.</td></tr>
+      <tr><td>Otomasyon</td><td><span class="ok">✓</span>Senin yerine tuşa basmaz, yetenek puanı vermez, oynamaz. Sadece öneri yapar; kararı sen verirsin.</td></tr>
+      <tr><td>Gizli oyuncular</td><td><span class="ok">✓</span>Oyuncu adı, eski Riot ID'leri ya da oyunun gizlediği oyuncular gösterilmez veya analiz edilmez.</td></tr>
+      <tr><td>Derece</td><td><span class="ok">✓</span>MMR, ELO ya da kendi puanlama sistemi yoktur.</td></tr>
+      <tr><td>Modlar</td><td><span class="ok">✓</span>Sadece Sihirdar Vadisi; ARAM'da sadece rün yüklenir. Arena ve diğer modlarda hiçbir şey yapmaz, Arena istatistiği yoktur.</td></tr>
+      <tr><td>Reklam ve ücret</td><td><span class="ok">✓</span>Ücretsizdir. Oyunda, panelde ve istemcide reklam yoktur.</td></tr>
+      <tr><td>API anahtarı</td><td><span class="ok">✓</span>Uygulamanın içinde Riot API anahtarı yoktur; uygulama Riot API'ye istek göndermez.</td></tr>
+    </table>
+  </section>
 
-  <h2>Gereksinimler</h2>
-  <ul>
-    <li>Windows 10 ya da 11</li>
-    <li>League of Legends istemcisi; oyun içi panel için oyun Kenarlıksız modda olmalı</li>
-  </ul>
+  <section id="veri">
+    <h2>Build verisi nereden geliyor?</h2>
+    <p>Geliştirici, Riot API'sinden Türkiye, Batı Avrupa ve Kore sunucularındaki Master ve üstü dereceli maçları kendi anahtarıyla toplar. Maçlardan sadece şampiyon, rol ve yama başına toplu sayılar çıkarılır (bir eşyanın ne sıklıkla alındığı, o maçların ne kadarının kazanıldığı, koridor altın farkı gibi). Bu dosyada oyuncu adı, Riot ID ya da başka bir kişisel bilgi yoktur. Uygulama her yamada sadece bu toplu istatistik dosyasını indirir.</p>
+  </section>
 
-  <h2>Ekran görüntüleri</h2>
-  <p class="note">Yakında.</p>
+  <section id="sss">
+    <h2>Sık sorulan sorular</h2>
+    <details>
+      <summary>Ücretli mi?</summary>
+      <p>Hayır. Pusula ücretsizdir; ücretli özellik, reklam ya da uygulama içi satın alma yoktur.</p>
+    </details>
+    <details>
+      <summary>Riot hesabımın şifresini ister mi?</summary>
+      <p>Hayır. Pusula açık olan LoL istemcisine kendi bilgisayarında bağlanır; hiçbir giriş bilgisi istemez.</p>
+    </details>
+    <details>
+      <summary>Kullanmak güvenli mi?</summary>
+      <p>Pusula sadece Riot'un üçüncü parti uygulamalar için sağladığı yerel arayüzleri kullanır; oyun belleğini okumaz, oyun dosyalarını değiştirmez ve senin yerine oynamaz. Riot Developer Portal'da kayıt ve onaydan sonra yayınlanacak.</p>
+    </details>
+    <details>
+      <summary>Tek ekranım var, kullanabilir miyim?</summary>
+      <p>Evet. Oyun içinde P paneli oyunun üstünde açılır. Yan ekran oyunun arkasında kalır; maçtan sonra görev çubuğundan açıp karnene bakabilirsin.</p>
+    </details>
+    <details>
+      <summary>Hangi modlarda çalışır?</summary>
+      <p>Sihirdar Vadisi'nde (dereceli, normal, antrenman). ARAM'da sadece rün yüklenir. Arena ve diğer özel modlarda bir şey yapmaz.</p>
+    </details>
+    <details>
+      <summary>Yeni yama gelince ne olur?</summary>
+      <p>Build istatistikleri her yama için yeniden toplanır, uygulama yeni dosyayı kendisi indirir. Yamanın ilk günlerinde yüksek elo verisi dolana kadar öneriler temel kurallardan ve Riot'un önerisinden gelir.</p>
+    </details>
+    <details>
+      <summary>Verilerim nereye gidiyor?</summary>
+      <p>Hiçbir yere. Kendi maç geçmişin ve ayarların sadece bilgisayarında durur. Ayrıntılar <a href="gizlilik.html">Gizlilik Politikası</a>'nda.</p>
+    </details>
+  </section>
 
-  <h2>İndir</h2>
-  <p class="note">Pusula henüz herkese açık değil. Riot Developer Portal üzerinden kayıt ve onaydan sonra yayınlanacak.</p>
+  <section id="indir">
+    <h2>Ekran görüntüleri</h2>
+    <p class="note">Yakında.</p>
+    <h2>İndir</h2>
+    <p class="note">Pusula henüz herkese açık değil. Riot Developer Portal üzerinden kayıt ve onaydan sonra yayınlanacak.</p>
+  </section>
 </main>
 
-<footer>
-  <p>Pusula ücretsiz bir hayran projesidir, Riot Games ile bağlantısı yoktur. İletişim: <a href="mailto:longliveaert@gmail.com">longliveaert@gmail.com</a></p>
+<footer><div class="wrap">
+  <div class="links">
+    <a href="kosullar.html">Kullanım Koşulları</a>
+    <a href="gizlilik.html">Gizlilik Politikası</a>
+    <a href="mailto:longliveaert@gmail.com">İletişim</a>
+  </div>
+  <p>Pusula ücretsiz bir hayran projesidir, Riot Games ile bağlantısı yoktur.</p>
   <p>Pusula isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</p>
   <p>Pusula was created under Riot Games' "Legal Jibber Jabber" policy using assets owned by Riot Games. Riot Games does not endorse or sponsor this project.</p>
-</footer>
+</div></footer>
 </body>
 </html>
