@@ -167,3 +167,8 @@ footer .links a { color: var(--muted); }
   nav { display: none; }
   td:first-child { width: 40%; }
 }
+
+.gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; margin: 12px 0 28px; }
+.gallery figure { margin: 0; background: var(--bg2); border: 1px solid var(--line); border-radius: 8px; padding: 8px; }
+.gallery img { width: 100%; height: auto; display: block; border-radius: 4px; }
+.gallery figcaption { color: var(--muted); font-size: 13px; margin-top: 6px; text-align: center; }
