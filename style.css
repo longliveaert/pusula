@@ -1,0 +1,89 @@
+:root {
+  --bg: #0f1419;
+  --panel: #182028;
+  --line: #2a3542;
+  --text: #d8dee6;
+  --muted: #8a96a3;
+  --accent: #4fb3a8;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.6 "Segoe UI", system-ui, sans-serif;
+}
+header, main, footer { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+header { padding-top: 40px; }
+nav { display: flex; gap: 18px; margin-bottom: 28px; font-size: 14px; }
+nav a { color: var(--muted); text-decoration: none; }
+nav a:hover, nav a[aria-current] { color: var(--text); }
+nav a.lang {
+  order: 99;
+  margin-left: auto;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 0 8px;
+}
+h1 { font-size: 40px; margin: 0; letter-spacing: 0.5px; }
+h1 span { color: var(--accent); }
+.tagline { color: var(--muted); font-size: 18px; margin: 6px 0 0; }
+h2 { font-size: 22px; margin: 40px 0 12px; }
+h3 { font-size: 17px; margin: 0 0 6px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+.card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 16px 18px;
+}
+.card p { margin: 0; color: var(--muted); font-size: 15px; }
+.note {
+  background: var(--panel);
+  border-left: 3px solid var(--accent);
+  padding: 12px 16px;
+  border-radius: 4px;
+  color: var(--muted);
+}
+ol.flow { padding-left: 0; list-style: none; counter-reset: s; }
+ol.flow li {
+  counter-increment: s;
+  position: relative;
+  padding: 10px 14px 10px 50px;
+  margin: 8px 0;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+ol.flow li::before {
+  content: counter(s);
+  position: absolute;
+  left: 14px;
+  top: 10px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--bg);
+  font-weight: 600;
+  text-align: center;
+  line-height: 24px;
+  font-size: 14px;
+}
+ol.flow li strong { color: var(--text); }
+table { width: 100%; border-collapse: collapse; font-size: 15px; }
+td { padding: 8px 10px; border-top: 1px solid var(--line); vertical-align: top; }
+td:first-child { width: 34%; color: var(--text); }
+td:last-child { color: var(--muted); }
+ul { padding-left: 22px; }
+li { margin: 4px 0; }
+a { color: var(--accent); }
+footer {
+  margin-top: 56px;
+  padding-top: 20px;
+  padding-bottom: 40px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 13px;
+}
+footer p { margin: 8px 0; }
