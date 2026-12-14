@@ -2,16 +2,18 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="theme-color" content="#0f1419">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Pusula: a free Windows companion for League of Legends players. Champion select, builds, an in-game panel and post-game progress.">
 <title>Pusula — a free desktop companion for League of Legends players</title>
 <link rel="icon" href="../logo.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../style.css?v=2">
+<link rel="stylesheet" href="../style.css?v=3">
 <link rel="alternate" hreflang="tr" href="../index.html">
 </head>
 <body>
+<a class="skip" href="#icerik">Skip to content</a>
 <div class="top"><div class="wrap">
-  <a class="brand" href="index.html"><img src="../logo.svg" alt="" width="26" height="26">Pusula</a>
+  <a class="brand" href="index.html"><img src="../logo.svg" alt="" width="26" height="26"><span translate="no">Pusula</span></a>
   <nav>
     <a href="#features">Features</a>
     <a href="#how">How to use</a>
@@ -24,7 +26,7 @@
 <div class="hero"><div class="wrap">
   <img src="../logo.svg" alt="Pusula logo" width="120" height="120">
   <div>
-    <h1>Pusula</h1>
+    <h1 translate="no">Pusula</h1>
     <p>A free Windows app that helps newer League of Legends players with champion select, builds and improving from game to game.</p>
     <div class="badges">
       <span class="badge">Free</span>
@@ -35,37 +37,37 @@
   </div>
 </div></div>
 
-<main class="wrap">
+<main class="wrap" id="icerik">
   <section id="features">
     <h2>What it does</h2>
     <div class="grid">
       <div class="card">
-        <span class="ic">🎯</span>
+        <span class="ic" aria-hidden="true">🎯</span>
         <h3>Champion select</h3>
         <p>Champions that do well in your role, good matchups against your lane opponent, safe blind picks, ban suggestions and strong bot lane duos. Your team's damage and frontline balance, plus your champion's abilities and tips.</p>
       </div>
       <div class="card">
-        <span class="ic">⚙️</span>
+        <span class="ic" aria-hidden="true">⚙️</span>
         <h3>Runes, spells and item set</h3>
         <p>A rune page, summoner spells and an item set for your champion are loaded into the client. You can change any of them in the client as usual; this can be turned off in the settings.</p>
       </div>
       <div class="card">
-        <span class="ic">🧭</span>
+        <span class="ic" aria-hidden="true">🧭</span>
         <h3>In-game panel</h3>
         <p>A small panel opened with a key: your next item, what your gold can buy, your full build, a swap suggestion based on enemy items, and item descriptions. It only uses information you can already see on the scoreboard.</p>
       </div>
       <div class="card">
-        <span class="ic">📈</span>
+        <span class="ic" aria-hidden="true">📈</span>
         <h3>After the game</h3>
         <p>A simple report card (CS, death timings, vision, kill participation, damage share), charts of your progress over recent games and goals based on your own history.</p>
       </div>
       <div class="card">
-        <span class="ic">🔔</span>
+        <span class="ic" aria-hidden="true">🔔</span>
         <h3>Notifications</h3>
         <p>Small notices when you have gold for an item, the suggested skill when you level up, a trinket swap suggestion (which trinket high-elo players use), and your own power spikes (levels 2 and 6, when you complete a core item). Each one can be turned off.</p>
       </div>
       <div class="card">
-        <span class="ic">🛡️</span>
+        <span class="ic" aria-hidden="true">🛡️</span>
         <h3>Lane tips</h3>
         <p>One suggestion based on whether your champion tends to be ahead or behind your lane opponent in high-elo games: play aggressively or play safe. If there is no clear difference, it says nothing.</p>
       </div>
@@ -87,15 +89,15 @@
     <h2>Following Riot's policies</h2>
     <p class="lead">Pusula is designed around Riot's developer policies.</p>
     <table>
-      <tr><td>Game memory</td><td><span class="ok">✓</span>Never read. Only the game's official local interfaces are used: the League Client API and the Live Client Data API.</td></tr>
-      <tr><td>Unknown information</td><td><span class="ok">✓</span>The panel never shows information the player couldn't already see in the game.</td></tr>
-      <tr><td>Timers</td><td><span class="ok">✓</span>No enemy ability, ultimate or summoner spell cooldowns or timers.</td></tr>
-      <tr><td>Automation</td><td><span class="ok">✓</span>Never presses keys, levels up skills or plays for you. It only suggests; you decide.</td></tr>
-      <tr><td>Hidden players</td><td><span class="ok">✓</span>No player names, historic Riot IDs or players hidden by the game are shown or analysed.</td></tr>
-      <tr><td>Ranking</td><td><span class="ok">✓</span>No MMR, ELO or alternative rating system.</td></tr>
-      <tr><td>Game modes</td><td><span class="ok">✓</span>Summoner's Rift only; in ARAM only runes are loaded. Nothing in Arena or other modes, and no Arena statistics.</td></tr>
-      <tr><td>Ads and payment</td><td><span class="ok">✓</span>Free. No ads in the game, the panel or the client.</td></tr>
-      <tr><td>API key</td><td><span class="ok">✓</span>The app contains no Riot API key and makes no requests to the Riot API.</td></tr>
+      <tr><th scope="row">Game memory</th><td><span class="ok" aria-hidden="true">✓</span>Never read. Only the game's official local interfaces are used: the League Client API and the Live Client Data API.</td></tr>
+      <tr><th scope="row">Unknown information</th><td><span class="ok" aria-hidden="true">✓</span>The panel never shows information the player couldn't already see in the game.</td></tr>
+      <tr><th scope="row">Timers</th><td><span class="ok" aria-hidden="true">✓</span>No enemy ability, ultimate or summoner spell cooldowns or timers.</td></tr>
+      <tr><th scope="row">Automation</th><td><span class="ok" aria-hidden="true">✓</span>Never presses keys, levels up skills or plays for you. It only suggests; you decide.</td></tr>
+      <tr><th scope="row">Hidden players</th><td><span class="ok" aria-hidden="true">✓</span>No player names, historic Riot IDs or players hidden by the game are shown or analysed.</td></tr>
+      <tr><th scope="row">Ranking</th><td><span class="ok" aria-hidden="true">✓</span>No MMR, ELO or alternative rating system.</td></tr>
+      <tr><th scope="row">Game modes</th><td><span class="ok" aria-hidden="true">✓</span>Summoner's Rift only; in ARAM only runes are loaded. Nothing in Arena or other modes, and no Arena statistics.</td></tr>
+      <tr><th scope="row">Ads and payment</th><td><span class="ok" aria-hidden="true">✓</span>Free. No ads in the game, the panel or the client.</td></tr>
+      <tr><th scope="row">API key</th><td><span class="ok" aria-hidden="true">✓</span>The app contains no Riot API key and makes no requests to the Riot API.</td></tr>
     </table>
   </section>
 
@@ -148,11 +150,11 @@
     <h2>Screenshots</h2>
     <p class="note">Captured with test data (numbers are examples).</p>
     <div class="gallery">
-      <figure><a href="../img/secim_panel_en.png"><img src="../img/secim_panel_en.png" alt="Champion select window" loading="lazy"></a><figcaption>Champion select window</figcaption></figure>
-      <figure><a href="../img/panel_en.png"><img src="../img/panel_en.png" alt="In-game P panel" loading="lazy"></a><figcaption>In-game P panel</figcaption></figure>
-      <figure><a href="../img/secim_en.png"><img src="../img/secim_en.png" alt="Side window: champion select" loading="lazy"></a><figcaption>Side window: champion select</figcaption></figure>
-      <figure><a href="../img/karne_en.png"><img src="../img/karne_en.png" alt="Match report" loading="lazy"></a><figcaption>Match report</figcaption></figure>
-      <figure><a href="../img/gelisim_en.png"><img src="../img/gelisim_en.png" alt="Progress" loading="lazy"></a><figcaption>Progress</figcaption></figure>
+      <figure><a href="../img/secim_panel_en.png"><img src="../img/secim_panel_en.png" width="360" height="506" alt="Champion select window" loading="lazy"></a><figcaption>Champion select window</figcaption></figure>
+      <figure><a href="../img/panel_en.png"><img src="../img/panel_en.png" width="540" height="643" alt="In-game P panel" loading="lazy"></a><figcaption>In-game P panel</figcaption></figure>
+      <figure><a href="../img/secim_en.png"><img src="../img/secim_en.png" width="1000" height="728" alt="Side window: champion select" loading="lazy"></a><figcaption>Side window: champion select</figcaption></figure>
+      <figure><a href="../img/karne_en.png"><img src="../img/karne_en.png" width="1000" height="745" alt="Match report" loading="lazy"></a><figcaption>Match report</figcaption></figure>
+      <figure><a href="../img/gelisim_en.png"><img src="../img/gelisim_en.png" width="1000" height="953" alt="Progress" loading="lazy"></a><figcaption>Progress</figcaption></figure>
     </div>
     <h2>Download</h2>
     <p class="note">Pusula is not publicly available yet. It will be released after registration and approval through the Riot Developer Portal.</p>
@@ -169,6 +171,6 @@
   <p>Pusula isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</p>
   <p>Pusula was created under Riot Games' "Legal Jibber Jabber" policy using assets owned by Riot Games. Riot Games does not endorse or sponsor this project.</p>
 </div></footer>
-<script src="../lightbox.js" defer></script>
+<script src="../lightbox.js?v=2" defer></script>
 </body>
 </html>

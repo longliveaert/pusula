@@ -5,6 +5,7 @@
   box.className = "lightbox";
   box.setAttribute("role", "dialog");
   box.setAttribute("aria-modal", "true");
+  box.setAttribute("aria-label", en ? "Screenshot" : "Ekran görüntüsü");
   box.hidden = true;
   box.innerHTML = '<button type="button" class="lb-close" aria-label="' + (en ? "Close" : "Kapat") + '">✕</button>' +
     '<figure><img alt=""><figcaption></figcaption></figure>';
@@ -42,6 +43,8 @@
     if (e.target !== img) close();          // resmin dışı (arka plan, yazı, ✕) kapatır
   });
   document.addEventListener("keydown", function (e) {
+    if (box.hidden) return;
     if (e.key === "Escape") close();
+    else if (e.key === "Tab") { e.preventDefault(); closeBtn.focus(); }   // odak pencerede kalır (tek odaklanabilir öğe ✕)
   });
 })();

@@ -2,16 +2,18 @@
 <html lang="tr">
 <head>
 <meta charset="utf-8">
+<meta name="theme-color" content="#0f1419">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Pusula: League of Legends oyuncuları için ücretsiz Windows yardımcısı. Şampiyon seçimi, build, oyun içi panel ve maç sonrası gelişim.">
 <title>Pusula — League of Legends oyuncuları için ücretsiz masaüstü yardımcısı</title>
 <link rel="icon" href="logo.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 <link rel="alternate" hreflang="en" href="en/index.html">
 </head>
 <body>
+<a class="skip" href="#icerik">İçeriğe atla</a>
 <div class="top"><div class="wrap">
-  <a class="brand" href="index.html"><img src="logo.svg" alt="" width="26" height="26">Pusula</a>
+  <a class="brand" href="index.html"><img src="logo.svg" alt="" width="26" height="26"><span translate="no">Pusula</span></a>
   <nav>
     <a href="#ozellikler">Özellikler</a>
     <a href="#nasil">Nasıl kullanılır</a>
@@ -24,7 +26,7 @@
 <div class="hero"><div class="wrap">
   <img src="logo.svg" alt="Pusula logosu" width="120" height="120">
   <div>
-    <h1>Pusula</h1>
+    <h1 translate="no">Pusula</h1>
     <p>League of Legends'a yeni başlayan oyunculara şampiyon seçiminde, build'de ve maçtan maça gelişmede yardım eden ücretsiz bir Windows uygulaması.</p>
     <div class="badges">
       <span class="badge">Ücretsiz</span>
@@ -35,37 +37,37 @@
   </div>
 </div></div>
 
-<main class="wrap">
+<main class="wrap" id="icerik">
   <section id="ozellikler">
     <h2>Ne yapar?</h2>
     <div class="grid">
       <div class="card">
-        <span class="ic">🎯</span>
+        <span class="ic" aria-hidden="true">🎯</span>
         <h3>Şampiyon seçimi</h3>
         <p>Rolünde iyi giden şampiyonlar, koridor rakibine karşı iyi eşleşmeler, kör seçimde güvenli seçenekler, ban önerileri ve alt koridorda iyi ikililer. Takımının hasar ve ön saf dengesi, şampiyonun yetenekleri ve ipuçları.</p>
       </div>
       <div class="card">
-        <span class="ic">⚙️</span>
+        <span class="ic" aria-hidden="true">⚙️</span>
         <h3>Rün, büyü ve eşya seti</h3>
         <p>Seçtiğin şampiyon için rün sayfası, büyüler ve eşya seti istemciye yüklenir. Hepsini istemcide istediğin gibi değiştirebilirsin; ayarlardan kapatılabilir.</p>
       </div>
       <div class="card">
-        <span class="ic">🧭</span>
+        <span class="ic" aria-hidden="true">🧭</span>
         <h3>Oyun içi panel</h3>
         <p>Bir tuşla açılan küçük panel: sıradaki eşyan, altınının neye yettiği, 6'lı build, rakiplerin eşyalarına göre değiştirme önerisi, eşyanın açıklaması. Sadece skor tablosunda zaten görebildiğin bilgiyi kullanır.</p>
       </div>
       <div class="card">
-        <span class="ic">📈</span>
+        <span class="ic" aria-hidden="true">📈</span>
         <h3>Maçtan sonra</h3>
         <p>Basit bir karne (minyon, ölüm zamanları, görüş, öldürmeye katılım, hasar payı), son maçlarındaki gelişimi gösteren grafikler ve kendi geçmişine göre hedefler.</p>
       </div>
       <div class="card">
-        <span class="ic">🔔</span>
+        <span class="ic" aria-hidden="true">🔔</span>
         <h3>Bildirimler</h3>
         <p>Eşya alabilecek altının olunca, seviye atlayınca önerilen yetenek, totem değişimi önerisi (yüksek elo hangi totemi kullanıyor) ve kendi güç artışların (seviye 2 ve 6, ana eşya bitirince) için küçük bildirimler. Her biri ayarlardan kapatılabilir.</p>
       </div>
       <div class="card">
-        <span class="ic">🛡️</span>
+        <span class="ic" aria-hidden="true">🛡️</span>
         <h3>Koridor ipuçları</h3>
         <p>Yüksek elo verisinde senin şampiyonunun rakibine karşı koridorda önde mi geride mi olduğuna göre tek bir öneri: baskı kur ya da sakin oyna. Belirgin fark yoksa bir şey söylemez.</p>
       </div>
@@ -87,15 +89,15 @@
     <h2>Riot kurallarına uyum</h2>
     <p class="lead">Pusula, Riot'un geliştirici politikalarına göre tasarlandı.</p>
     <table>
-      <tr><td>Oyun belleği</td><td><span class="ok">✓</span>Okunmaz. Sadece oyunun resmî yerel arayüzleri kullanılır: League Client API ve Live Client Data API.</td></tr>
-      <tr><td>Bilinmeyen bilgi</td><td><span class="ok">✓</span>Panel, oyuncunun oyunda zaten göremediği hiçbir bilgiyi göstermez.</td></tr>
-      <tr><td>Sayaçlar</td><td><span class="ok">✓</span>Rakibin yetenek, ulti ya da büyü bekleme süresi ve zamanlayıcısı yoktur.</td></tr>
-      <tr><td>Otomasyon</td><td><span class="ok">✓</span>Senin yerine tuşa basmaz, yetenek puanı vermez, oynamaz. Sadece öneri yapar; kararı sen verirsin.</td></tr>
-      <tr><td>Gizli oyuncular</td><td><span class="ok">✓</span>Oyuncu adı, eski Riot ID'leri ya da oyunun gizlediği oyuncular gösterilmez veya analiz edilmez.</td></tr>
-      <tr><td>Derece</td><td><span class="ok">✓</span>MMR, ELO ya da kendi puanlama sistemi yoktur.</td></tr>
-      <tr><td>Modlar</td><td><span class="ok">✓</span>Sadece Sihirdar Vadisi; ARAM'da sadece rün yüklenir. Arena ve diğer modlarda hiçbir şey yapmaz, Arena istatistiği yoktur.</td></tr>
-      <tr><td>Reklam ve ücret</td><td><span class="ok">✓</span>Ücretsizdir. Oyunda, panelde ve istemcide reklam yoktur.</td></tr>
-      <tr><td>API anahtarı</td><td><span class="ok">✓</span>Uygulamanın içinde Riot API anahtarı yoktur; uygulama Riot API'ye istek göndermez.</td></tr>
+      <tr><th scope="row">Oyun belleği</th><td><span class="ok" aria-hidden="true">✓</span>Okunmaz. Sadece oyunun resmî yerel arayüzleri kullanılır: League Client API ve Live Client Data API.</td></tr>
+      <tr><th scope="row">Bilinmeyen bilgi</th><td><span class="ok" aria-hidden="true">✓</span>Panel, oyuncunun oyunda zaten göremediği hiçbir bilgiyi göstermez.</td></tr>
+      <tr><th scope="row">Sayaçlar</th><td><span class="ok" aria-hidden="true">✓</span>Rakibin yetenek, ulti ya da büyü bekleme süresi ve zamanlayıcısı yoktur.</td></tr>
+      <tr><th scope="row">Otomasyon</th><td><span class="ok" aria-hidden="true">✓</span>Senin yerine tuşa basmaz, yetenek puanı vermez, oynamaz. Sadece öneri yapar; kararı sen verirsin.</td></tr>
+      <tr><th scope="row">Gizli oyuncular</th><td><span class="ok" aria-hidden="true">✓</span>Oyuncu adı, eski Riot ID'leri ya da oyunun gizlediği oyuncular gösterilmez veya analiz edilmez.</td></tr>
+      <tr><th scope="row">Derece</th><td><span class="ok" aria-hidden="true">✓</span>MMR, ELO ya da kendi puanlama sistemi yoktur.</td></tr>
+      <tr><th scope="row">Modlar</th><td><span class="ok" aria-hidden="true">✓</span>Sadece Sihirdar Vadisi; ARAM'da sadece rün yüklenir. Arena ve diğer modlarda hiçbir şey yapmaz, Arena istatistiği yoktur.</td></tr>
+      <tr><th scope="row">Reklam ve ücret</th><td><span class="ok" aria-hidden="true">✓</span>Ücretsizdir. Oyunda, panelde ve istemcide reklam yoktur.</td></tr>
+      <tr><th scope="row">API anahtarı</th><td><span class="ok" aria-hidden="true">✓</span>Uygulamanın içinde Riot API anahtarı yoktur; uygulama Riot API'ye istek göndermez.</td></tr>
     </table>
   </section>
 
@@ -144,11 +146,11 @@
     <h2>Ekran görüntüleri</h2>
     <p class="note">Test verisiyle alınmış görüntüler (sayılar örnek).</p>
     <div class="gallery">
-      <figure><a href="img/secim_panel_tr.png"><img src="img/secim_panel_tr.png" alt="Şampiyon seçimi penceresi" loading="lazy"></a><figcaption>Şampiyon seçimi penceresi</figcaption></figure>
-      <figure><a href="img/panel_tr.png"><img src="img/panel_tr.png" alt="Oyun içi P paneli" loading="lazy"></a><figcaption>Oyun içi P paneli</figcaption></figure>
-      <figure><a href="img/secim_tr.png"><img src="img/secim_tr.png" alt="Yan ekran: seçim" loading="lazy"></a><figcaption>Yan ekran: seçim</figcaption></figure>
-      <figure><a href="img/karne_tr.png"><img src="img/karne_tr.png" alt="Maç sonu karnesi" loading="lazy"></a><figcaption>Maç sonu karnesi</figcaption></figure>
-      <figure><a href="img/gelisim_tr.png"><img src="img/gelisim_tr.png" alt="Gelişim" loading="lazy"></a><figcaption>Gelişim</figcaption></figure>
+      <figure><a href="img/secim_panel_tr.png"><img src="img/secim_panel_tr.png" width="360" height="480" alt="Şampiyon seçimi penceresi" loading="lazy"></a><figcaption>Şampiyon seçimi penceresi</figcaption></figure>
+      <figure><a href="img/panel_tr.png"><img src="img/panel_tr.png" width="540" height="653" alt="Oyun içi P paneli" loading="lazy"></a><figcaption>Oyun içi P paneli</figcaption></figure>
+      <figure><a href="img/secim_tr.png"><img src="img/secim_tr.png" width="1000" height="743" alt="Yan ekran: seçim" loading="lazy"></a><figcaption>Yan ekran: seçim</figcaption></figure>
+      <figure><a href="img/karne_tr.png"><img src="img/karne_tr.png" width="1000" height="745" alt="Maç sonu karnesi" loading="lazy"></a><figcaption>Maç sonu karnesi</figcaption></figure>
+      <figure><a href="img/gelisim_tr.png"><img src="img/gelisim_tr.png" width="1000" height="953" alt="Gelişim" loading="lazy"></a><figcaption>Gelişim</figcaption></figure>
     </div>
     <h2>İndir</h2>
     <p class="note">Pusula henüz herkese açık değil. Riot Developer Portal üzerinden kayıt ve onaydan sonra yayınlanacak.</p>
@@ -165,6 +167,6 @@
   <p>Pusula isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</p>
   <p>Pusula was created under Riot Games' "Legal Jibber Jabber" policy using assets owned by Riot Games. Riot Games does not endorse or sponsor this project.</p>
 </div></footer>
-<script src="lightbox.js" defer></script>
+<script src="lightbox.js?v=2" defer></script>
 </body>
 </html>
