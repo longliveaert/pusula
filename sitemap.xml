@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://longliveaert.github.io/pusula/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://longliveaert.github.io/pusula/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://longliveaert.github.io/pusula/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://longliveaert.github.io/pusula/en/"/>
+  </url>
+  <url>
+    <loc>https://longliveaert.github.io/pusula/en/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://longliveaert.github.io/pusula/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://longliveaert.github.io/pusula/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://longliveaert.github.io/pusula/en/"/>
+  </url>
+  <url>
+    <loc>https://longliveaert.github.io/pusula/kosullar.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://longliveaert.github.io/pusula/kosullar.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://longliveaert.github.io/pusula/en/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://longliveaert.github.io/pusula/en/terms.html"/>
+  </url>
+  <url>
+    <loc>https://longliveaert.github.io/pusula/en/terms.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://longliveaert.github.io/pusula/kosullar.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://longliveaert.github.io/pusula/en/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://longliveaert.github.io/pusula/en/terms.html"/>
+  </url>
+  <url>
+    <loc>https://longliveaert.github.io/pusula/gizlilik.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://longliveaert.github.io/pusula/gizlilik.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://longliveaert.github.io/pusula/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://longliveaert.github.io/pusula/en/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://longliveaert.github.io/pusula/en/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://longliveaert.github.io/pusula/gizlilik.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://longliveaert.github.io/pusula/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://longliveaert.github.io/pusula/en/privacy.html"/>
+  </url>
+</urlset>
