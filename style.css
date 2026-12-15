@@ -57,15 +57,9 @@ nav a:hover, nav a[aria-current] { color: var(--text); }
 .hero img { width: 120px; height: 120px; flex: none; }
 .hero h1 { font-size: 46px; margin: 0; line-height: 1.1; }
 .hero p { color: var(--muted); font-size: 19px; margin: 12px 0 20px; max-width: 560px; }
-.badges { display: flex; flex-wrap: wrap; gap: 8px; }
-.badge {
-  font-size: 13px;
-  color: var(--accent);
-  background: var(--accent-dim);
-  border: 1px solid rgba(79, 179, 168, 0.35);
-  border-radius: 999px;
-  padding: 3px 12px;
-}
+.badges { display: flex; flex-wrap: wrap; gap: 4px 10px; }
+.badge { font-size: 15px; font-weight: 600; color: var(--accent); }
+.badge + .badge::before { content: "·"; content: "·" / ""; margin-right: 10px; }
 .page-head { padding: 44px 0 8px; }
 .page-head h1 { font-size: 34px; margin: 0; }
 .page-head p { color: var(--muted); margin: 4px 0 0; }
