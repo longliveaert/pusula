@@ -109,7 +109,7 @@
     <h2>Riot kurallarına uyum</h2>
     <p class="lead">Pusula, Riot'un geliştirici politikalarına göre tasarlandı.</p>
     <table>
-      <tr><th scope="row">Oyun belleği</th><td><span class="ok" aria-hidden="true">✓</span>Okunmaz. Sadece oyunun resmî yerel arayüzleri kullanılır: League Client API ve Live Client Data API.</td></tr>
+      <tr><th scope="row">Oyun belleği</th><td><span class="ok" aria-hidden="true">✓</span>Okunmaz. Sadece oyunun ve istemcinin bu bilgisayardaki yerel arayüzleri kullanılır: League Client API ve Live Client Data API.</td></tr>
       <tr><th scope="row">Bilinmeyen bilgi</th><td><span class="ok" aria-hidden="true">✓</span>Panel, oyuncunun oyunda zaten göremediği hiçbir bilgiyi göstermez.</td></tr>
       <tr><th scope="row">Sayaçlar</th><td><span class="ok" aria-hidden="true">✓</span>Rakibin yetenek, ulti ya da büyü bekleme süresi ve zamanlayıcısı yoktur.</td></tr>
       <tr><th scope="row">Otomasyon</th><td><span class="ok" aria-hidden="true">✓</span>Senin yerine tuşa basmaz, yetenek puanı vermez, oynamaz. Sadece öneri yapar; kararı sen verirsin.</td></tr>
@@ -123,7 +123,7 @@
 
   <section id="veri">
     <h2>Build verisi nereden geliyor?</h2>
-    <p>Geliştirici, Riot API'sinden Türkiye, Batı Avrupa ve Kore sunucularındaki Master ve üstü dereceli maçları kendi anahtarıyla toplar. Maçlardan sadece şampiyon, rol ve yama başına toplu sayılar çıkarılır (bir eşyanın ne sıklıkla alındığı, o maçların ne kadarının kazanıldığı, koridor altın farkı gibi). Bu dosyada oyuncu adı, Riot ID ya da başka bir kişisel bilgi yoktur. Uygulama her yamada sadece bu toplu istatistik dosyasını indirir.</p>
+    <p>Geliştirici, Riot API'sinden Türkiye, Batı Avrupa ve Kore sunucularındaki Master ve üstü dereceli maçları kendi anahtarıyla toplar. Maçlardan şampiyon, rol ve yama başına toplu sayılar çıkarılır (bir eşyanın ne sıklıkla alındığı, o maçların ne kadarının kazanıldığı, koridor altın farkı gibi). Yayınlanan istatistik dosyasında oyuncu adı, Riot ID ya da başka bir kişisel bilgi yoktur. Uygulama bu verilerden sadece toplu istatistik dosyasını indirir. Geliştiricinin toplarken kendi bilgisayarında tuttuğu dosyalar <a href="gizlilik.html">Gizlilik Politikası</a>'nda yazıyor.</p>
   </section>
 
   <section id="sss">
@@ -138,7 +138,7 @@
     </details>
     <details>
       <summary>Kullanmak güvenli mi?</summary>
-      <p>Pusula sadece Riot'un üçüncü parti uygulamalar için sağladığı yerel arayüzleri kullanır; oyun belleğini okumaz, oyun dosyalarını değiştirmez ve senin yerine oynamaz. Riot Developer Portal'da kayıt ve onaydan sonra yayınlanacak.</p>
+      <p>Pusula sadece League istemcisinin ve oyunun bilgisayarındaki yerel arayüzlerini kullanır; oyun belleğini okumaz, oyun dosyalarını değiştirmez ve senin yerine oynamaz. Riot Developer Portal'da kayıt ve onaydan sonra yayınlanacak.</p>
     </details>
     <details>
       <summary>Tek ekranım var, kullanabilir miyim?</summary>

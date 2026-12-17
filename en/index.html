@@ -109,7 +109,7 @@
     <h2>Following Riot's policies</h2>
     <p class="lead">Pusula is designed around Riot's developer policies.</p>
     <table>
-      <tr><th scope="row">Game memory</th><td><span class="ok" aria-hidden="true">✓</span>Never read. Only the game's official local interfaces are used: the League Client API and the Live Client Data API.</td></tr>
+      <tr><th scope="row">Game memory</th><td><span class="ok" aria-hidden="true">✓</span>Never read. Only the local interfaces of the game and the client on this PC are used: the League Client API and the Live Client Data API.</td></tr>
       <tr><th scope="row">Unknown information</th><td><span class="ok" aria-hidden="true">✓</span>The panel never shows information the player couldn't already see in the game.</td></tr>
       <tr><th scope="row">Timers</th><td><span class="ok" aria-hidden="true">✓</span>No enemy ability, ultimate or summoner spell cooldowns or timers.</td></tr>
       <tr><th scope="row">Automation</th><td><span class="ok" aria-hidden="true">✓</span>Never presses keys, levels up skills or plays for you. It only suggests; you decide.</td></tr>
@@ -123,7 +123,7 @@
 
   <section id="data">
     <h2>Where the build data comes from</h2>
-    <p>The developer collects Master+ ranked games from the Turkey, Europe West and Korea servers through the Riot API with their own key. Only aggregated counts per champion, role and patch are kept (for example how often an item is bought, how often those games are won, and lane gold difference). The file contains no player names, Riot IDs or other personal information. The app only downloads this aggregated statistics file each patch.</p>
+    <p>The developer collects Master+ ranked games from the Turkey, Europe West and Korea servers through the Riot API with their own key. Aggregated counts per champion, role and patch are computed from these games (for example how often an item is bought, how often those games are won, and lane gold difference). The published statistics file contains no player names, Riot IDs or other personal information. Of this data, the app downloads only the aggregated statistics file. The files the developer keeps on their own computer while collecting are described in the <a href="privacy.html">Privacy Policy</a>.</p>
   </section>
 
   <section id="faq">
@@ -138,7 +138,7 @@
     </details>
     <details>
       <summary>Is it safe to use?</summary>
-      <p>Pusula only uses the local interfaces Riot provides for third-party apps; it does not read game memory, change game files or play for you. It will be released after registration and approval on the Riot Developer Portal.</p>
+      <p>Pusula only uses the local interfaces of the League client and the game on your PC; it does not read game memory, change game files or play for you. It will be released after registration and approval on the Riot Developer Portal.</p>
     </details>
     <details>
       <summary>I only have one monitor. Can I use it?</summary>
